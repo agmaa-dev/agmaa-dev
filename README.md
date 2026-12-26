@@ -1,16 +1,25 @@
-## Hi there 👋
+<a href="https://agmaa.dev"><picture><source media="(prefers-color-scheme: dark)" srcset="img/niveau-sombre.svg"><img src="img/niveau-clair.svg" alt="agmaa en blocs : le personnage ramasse les miettes et sort par la porte" width="100%"></picture></a>
 
-<!--
-**agmaa-dev/agmaa-dev** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Je fabrique des apps, un coach pour League of Legends, un jeu et un bot. Tout est sur [agmaa.dev](https://agmaa.dev).
 
-Here are some ideas to get you started:
+### Inventaire
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+<p>
+<a href="https://hokora.page"><picture><source media="(prefers-color-scheme: dark)" srcset="img/objet-hokora-sombre.svg"><img src="img/objet-hokora-clair.svg" alt="HOKORA, app" width="270"></picture></a>
+<a href="https://sharlyy.fr"><picture><source media="(prefers-color-scheme: dark)" srcset="img/objet-sharlyy-sombre.svg"><img src="img/objet-sharlyy-clair.svg" alt="Sharlyy, app" width="270"></picture></a>
+<a href="https://tti.baoul.agency"><picture><source media="(prefers-color-scheme: dark)" srcset="img/objet-tti-sombre.svg"><img src="img/objet-tti-clair.svg" alt="TTI, outil" width="270"></picture></a>
+<picture><source media="(prefers-color-scheme: dark)" srcset="img/objet-smashrun-sombre.svg"><img src="img/objet-smashrun-clair.svg" alt="SmashRun, jeu en cours" width="270"></picture>
+<picture><source media="(prefers-color-scheme: dark)" srcset="img/objet-vigilume-sombre.svg"><img src="img/objet-vigilume-clair.svg" alt="Vigilume, bot en cours" width="270"></picture>
+<a href="https://agmaa.dev"><picture><source media="(prefers-color-scheme: dark)" srcset="img/objet-site-sombre.svg"><img src="img/objet-site-clair.svg" alt="Tout voir sur agmaa.dev" width="270"></picture></a>
+</p>
+
+### Équipement
+
+<p>
+<picture><source media="(prefers-color-scheme: dark)" srcset="img/outil-next-sombre.svg"><img src="img/outil-next-clair.svg" alt="Next.js"></picture>
+<picture><source media="(prefers-color-scheme: dark)" srcset="img/outil-react-sombre.svg"><img src="img/outil-react-clair.svg" alt="React"></picture>
+<picture><source media="(prefers-color-scheme: dark)" srcset="img/outil-ts-sombre.svg"><img src="img/outil-ts-clair.svg" alt="TypeScript"></picture>
+<picture><source media="(prefers-color-scheme: dark)" srcset="img/outil-supabase-sombre.svg"><img src="img/outil-supabase-clair.svg" alt="Supabase"></picture>
+<picture><source media="(prefers-color-scheme: dark)" srcset="img/outil-csharp-sombre.svg"><img src="img/outil-csharp-clair.svg" alt="C#"></picture>
+<picture><source media="(prefers-color-scheme: dark)" srcset="img/outil-workers-sombre.svg"><img src="img/outil-workers-clair.svg" alt="Cloudflare Workers"></picture>
+</p>
